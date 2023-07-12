@@ -1,5 +1,7 @@
+## 🤍 문서
 - [킥오프 미팅](https://github.com/woowacourse-teams/2023-yozm-cafe/wiki/%ED%82%A5%EC%98%A4%ED%94%84-%EB%AF%B8%ED%8C%85)
 - [사용자 스토리맵](https://github.com/woowacourse-teams/2023-yozm-cafe/wiki/사용자-스토리맵-(2023-06-29))
+- [브랜치 전략](https://github.com/woowacourse-teams/2023-yozm-cafe/wiki/Git-Branch-전략)
 
 ## ⭐️ 팀 요즘카페 소개
 ### 프론트엔드
